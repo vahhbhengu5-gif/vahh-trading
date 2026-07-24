@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAHH TRADING</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container site-nav">
+            <a href="index.html" class="brand">
+                <img src="LOGO.png" alt="VAHH TRADING logo" class="nav-logo">
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html">Store</a>
+                <a href="coffee-maker.html">Coffee Maker</a>
+                <a href="microwave.html">Microwave</a>
+                <a href="smartphone.html">Smartphone</a>
+                <a href="about.html">About</a>
+                <a href="checkout.html" class="btn btn-secondary">Checkout</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <img src="VAHH TRADING.png" alt="VAHH TRADING banner" class="banner-image">
+        <div class="banner-copy">
+            <p>Premium products delivered with style.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Shop smarter. Buy confidently.</h2>
+                <p>Discover curated essentials for your lifestyle. Add favorites to your cart and check out securely with fast shipping.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn btn-primary">Browse Products</a>
+                    <button class="btn btn-secondary" onclick="document.getElementById('checkoutButton').scrollIntoView({ behavior: 'smooth' })">View Cart</button>
+                </div>
+            </div>
+
+            <div class="cart-panel">
+                <h3>Your cart</h3>
+                <div id="cartItems" class="cart-items"></div>
+                <div class="cart-summary">
+                    <div>
+                        <span>Items</span>
+                        <strong id="cartCount">0</strong>
+                    </div>
+                    <div>
+                        <span>Total</span>
+                        <strong id="cartTotal">$0.00</strong>
+                    </div>
+                </div>
+                <button id="checkoutButton" class="checkout-btn" disabled>Checkout</button>
+            </div>
+        </section>
+
+        <section class="shop-tools">
+            <div class="container tools-wrapper">
+                <div class="search-box">
+                    <label for="searchInput">Search products</label>
+                    <input id="searchInput" type="search" placeholder="Search by product name, description, or category">
+                </div>
+                <div id="categoryFilter" class="category-filter" aria-label="Product categories"></div>
+            </div>
+        </section>
+
+        <section id="products" class="main-grid">
+            <div>
+                <h2>Featured products</h2>
+                <p>Handpicked items for everyday style, travel, and productivity.</p>
+                <div id="productList" class="product-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VAHH TRADING. Built for modern online shopping.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

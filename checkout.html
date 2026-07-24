@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | VAHH TRADING</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container site-nav">
+            <a href="index.html" class="brand">
+                <img src="LOGO.png" alt="VAHH TRADING logo" class="nav-logo">
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Store</a>
+                <a href="coffee-maker.html">Coffee Maker</a>
+                <a href="microwave.html">Microwave</a>
+                <a href="smartphone.html">Smartphone</a>
+                <a href="checkout.html" class="btn btn-secondary">Checkout</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-intro">
+        <div class="container">
+            <p>Review your order, enter delivery details, and place your purchase securely.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="checkout-page">
+            <section class="checkout-summary">
+                <h2>Order summary</h2>
+                <div id="checkoutItems" class="checkout-list"></div>
+                <div class="checkout-total-row">
+                    <span>Total</span>
+                    <span id="checkoutTotal">R0.00</span>
+                </div>
+            </section>
+
+            <section class="checkout-form">
+                <h3>Delivery details</h3>
+                <form id="checkoutForm">
+                    <div class="form-row">
+                        <label>
+                            Name
+                            <input type="text" name="name" required>
+                        </label>
+                        <label>
+                            Email
+                            <input type="email" name="email" required>
+                        </label>
+                    </div>
+                    <label>
+                        Phone
+                        <input type="tel" name="phone" required>
+                    </label>
+                    <label>
+                        Delivery address
+                        <textarea name="address" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Place order</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VAHH TRADING</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
